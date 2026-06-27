@@ -13,6 +13,6 @@ export default defineConfig({
   schema: "./src/db/schema.ts",
   out: "./drizzle",
   dbCredentials: {
-    url: process.env.DATABASE_URL || "postgresql://postgres:password@localhost:5432/vibe_db",
+    url: process.env.DATABASE_URL || "postgresql://postgres:123F%40dhil@localhost:5432/dev",
   },
 });
